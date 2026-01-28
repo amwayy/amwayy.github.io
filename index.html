@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>个人项目主页</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .section-title {
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        .project-card {
+            transition: all 0.2s ease;
+            border: none;
+            border-radius: 12px;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-btn {
+            width: 100%;
+            font-weight: 500;
+        }
+
+        footer {
+            color: #999;
+            font-size: 0.9rem;
+            margin-top: 60px;
+        }
+        
+        .fancy-title {
+            font-family: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container py-5">
+
+    <!-- 头部 -->
+    <div class="text-center mb-5">
+        <h1 class="fw-bold fancy-title">Chenxu's Homepage</h1>
+        <p class="text-muted mt-2">Games & Puzzles</p>
+    </div>
+
+    <!-- ================= 游戏 ================= -->
+    <div class="mb-5">
+        <h4 class="section-title">🎮 游戏</h4>
+
+        <div class="row g-3">
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-primary">
+                    <div class="fw-semibold fs-3">活字印刷</div>
+                    <span class="badge rounded-pill text-bg-primary">
+                        开发中
+                    </span>
+                    <img
+                        src="gifs/chinese_scrabble_demo.gif"
+                        class="img-fluid rounded mb-2"
+                        alt="Chinese Scrabble Preview"
+                    >
+                    <div class="text-muted small mb-2">牌组构筑，但是所有初始牌都是笔画。你可以用笔画拼出汉字来得分，分数达标通过轮次后将获得奖励（类小丑牌玩法）。同时你也可以将拼出的汉字部件加入到牌组中，以便后续更快捷地拼出高分汉字。目前已实现基本游戏循环，计划2027年上架steam。</div>
+
+                    <button
+                    type="button"
+                    class="btn btn-outline-primary project-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#chineseScrabbleDemoModal"
+                    >
+                    查看演示视频
+                    </button>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-primary">
+                    <div class="fw-semibold fs-3">Scrabble Trainer</div>
+                    <span class="badge rounded-pill text-bg-primary">
+                        开发中
+                    </span>
+                    <img
+                        src="gifs/scrabble_trainer_demo.gif"
+                        class="img-fluid rounded mb-2"
+                        alt="Scrabble Trainer Preview"
+                    >
+                    <div class="text-muted small mb-2">英语单词拼写游戏，主要用于Scrabble桌游训练。在“乱序还原”模式中，你需要把打乱的字母块恢复成原来的单词；“自由拼写”模式则需从字母块中选出任意个拼出单词；“单词拓展”把给定单词拓展成新的单词；此外还有与单词定义相关的多种模式。计划2026年上半年上架Google Play和App Store。</div>
+
+                    <button
+                    type="button"
+                    class="btn btn-outline-primary project-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#scrabbleTrainerDemoModal"
+                    >
+                    查看演示视频
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="row g-3">
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-primary">
+                    <div class="text-muted small mb-2">
+                        在扫雷中引入刷新当前雷排布的机制，围绕扫雷玩法设有硬核谜题以及限时挑战。
+                    </div>
+                    <a href="https://amwayy.itch.io/minesweeper"
+                       class="btn btn-outline-primary project-btn">
+                        MinesWeeper
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-primary">
+                    <div class="text-muted small mb-2">
+                        Yet another roguelite card game. 可通过击败敌人获取其技能卡牌。
+                    </div>
+                    <a href="https://amwayy.itch.io/isaac-variant"
+                       class="btn btn-outline-primary project-btn">
+                        Isaac Variant 
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-primary">
+                    <div class="text-muted small mb-2">
+                        双人对战卡牌游戏，改编自同名桌游。
+                    </div>
+                    <a href="https://amwayy.itch.io/arcane-bakery-clash"
+                       class="btn btn-outline-primary project-btn">
+                        奥术烘焙大赛
+                    </a>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-primary">
+                    <div class="text-muted small mb-2">
+                        通过掷出骰子的点数攻击的卡牌游戏，改编自同名桌游。
+                    </div>
+                    <a href="https://amwayy.itch.io/doom-machine"
+                       class="btn btn-outline-primary project-btn">
+                        末日机器
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-primary">
+                    <div class="text-muted small mb-2">
+                        和人机进行单词接龙对战，前后单词重叠部分越多得分越高。
+                    </div>
+                    <a href="https://amwayy.github.io/puzzles/word_string/"
+                       class="btn btn-outline-primary project-btn">
+                        单词接龙
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= 谜题 ================= -->
+    <div class="mb-5">
+        <h4 class="section-title">🧩 谜题</h4>
+
+        <div class="row g-3">
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-success">
+                    <div class="text-muted small mb-2">
+                        一道基于Word Ladder的谜题。
+                    </div>
+                    <a href="https://amwayy.github.io/puzzles/word_ladder/"
+                       class="btn btn-outline-success project-btn">
+                        节节高
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-success">
+                    <div class="text-muted small mb-2">
+                        找到一个单词可以同时和给定的3个单词组词。
+                    </div>
+                    <a href="https://amwayy.github.io/puzzles/word_pairing/"
+                       class="btn btn-outline-success project-btn">
+                        3Fall
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-success">
+                    <div class="text-muted small mb-2">
+                        收录了2024年《泰晤士报》中所有的Cryptic Crossword Clue，可进行连续挑战。
+                    </div>
+                    <a href="https://amwayy.github.io/puzzles/cryptic_rush/"
+                       class="btn btn-outline-success project-btn">
+                        Cryptic Rush
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-success">
+                    <div class="text-muted small mb-2">
+                        收录了《泰晤士报》中一段时间内的Cryptic Quintagram谜题。
+                    </div>
+                    <a href="https://amwayy.github.io/puzzles/quintagram/"
+                       class="btn btn-outline-success project-btn">
+                        Cryptic Quintagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= 其他 ================= -->
+    <div class="mb-5">
+        <h4 class="section-title">📦 其他</h4>
+
+        <div class="row g-3">
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-secondary">
+                    <div class="text-muted small mb-2">
+                        使用manim库制作视频，在B站获得10k+粉丝。
+                    </div>
+                    <a href="https://space.bilibili.com/314399005"
+                       class="btn btn-outline-dark project-btn">
+                        计算机学科基础教程
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-secondary">
+                    <div class="text-muted small mb-2">
+                        发布于B站的专栏。
+                    </div>
+                    <a href="https://www.bilibili.com/read/readlist/rl893523"
+                       class="btn btn-outline-dark project-btn">
+                        英文Cryptic字谜教程
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card project-card p-3 border border-secondary">
+                    <div class="text-muted small mb-2">
+                        用于解“汉兜”谜题的工具。
+                    </div>
+                    <a href="https://amwayy.github.io/HandleSolver/"
+                       class="btn btn-outline-dark project-btn">
+                        汉兜找词
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <!-- <footer class="text-center">
+        © 2026 Chenxu · Built with Bootstrap
+    </footer> -->
+
+</div>
+
+<div class="modal fade" id="chineseScrabbleDemoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content" style="border-radius: 14px; overflow: hidden;">
+      <div class="modal-header">
+        <h5 class="modal-title">《活字印刷》演示视频</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body p-0">
+        <video
+          id="chineseScrabbleDemoVideo"
+          controls
+          playsinline
+          preload="metadata"
+          style="width: 100%; height: auto; display: block;"
+        >
+          <source src="videos/chinese_scrabble_demo.mp4" type="video/mp4">
+          你的浏览器不支持 video 标签。
+        </video>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="scrabbleTrainerDemoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="border-radius: 14px; overflow: hidden;">
+      <div class="modal-header">
+        <h5 class="modal-title">《Scrabble Trainer》“乱序还原”模式演示视频</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body p-0 d-flex justify-content-center">
+        <video
+          id="scrabbleTrainerDemoVideo"
+          controls
+          playsinline
+          preload="metadata"
+          style="width: 50%; height: auto; display: block;"
+        >
+          <source src="videos/scrabble_trainer_demo.mp4" type="video/mp4">
+          你的浏览器不支持 video 标签。
+        </video>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const videoModalEl = document.getElementById('videoModal');
+  const videoEl = document.getElementById('demoVideo');
+
+  // 打开弹窗后尝试自动播放（有些浏览器会拦截带声音的自动播放）
+  videoModalEl.addEventListener('shown.bs.modal', () => {
+    const p = videoEl.play();
+    if (p && typeof p.catch === 'function') p.catch(() => {});
+  });
+
+  // 关闭弹窗时暂停并回到开头（不留声音、不继续播放）
+  videoModalEl.addEventListener('hidden.bs.modal', () => {
+    videoEl.pause();
+    videoEl.currentTime = 0;
+  });
+</script>
+
+</body>
+</html>
